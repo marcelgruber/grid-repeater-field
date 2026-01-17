@@ -12,7 +12,6 @@
 @import "./borderRadius.css";
 @import "./breakpoints.css";
 @import "./shadows.css";
-@import "./material-ui-icons.css";
 
 :root {
   --radius: 0.625rem;

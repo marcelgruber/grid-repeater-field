@@ -1,8 +1,9 @@
 {
-  "name": "marketplace-icon-picker",
+  "name": "marketplace-grid-repeater",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "A multi-column grid/repeater custom field for Sitecore Marketplace",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
@@ -10,8 +11,6 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@mdi/js": "^7.4.47",
-    "@mdi/react": "^1.6.1",
     "@radix-ui/react-slot": "^1.2.3",
     "@sitecore-marketplace-sdk/client": "^0.2.0",
     "@sitecore-marketplace-sdk/xmc": "^0.2.0",
@@ -21,7 +20,6 @@
     "lucide-react": "^0.525.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
-    "react-resizable-panels": "^3.0.4",
     "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {
